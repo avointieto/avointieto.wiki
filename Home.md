@@ -1,4 +1,4 @@
-# avointieto
+# avointieto - yhteisö
 
 Yhteisö, joka pyrkii edistämään tiedon avoimuutta informaatioteknisillä ratkaisuilla.
 
